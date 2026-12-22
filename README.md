@@ -1,0 +1,1 @@
+No-frills script for validating build artifacts with Bun or Node.
