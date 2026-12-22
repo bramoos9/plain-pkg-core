@@ -1,0 +1,7 @@
+# local ignores - bramoos9
+.DS_Store
+.env.*.local
+.direnv/
+.idea/
+node_modules/
+dist/
